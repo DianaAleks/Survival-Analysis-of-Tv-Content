@@ -1,0 +1,5 @@
+# Data files
+*.csv
+*.jsonl
+*.json
+*.json.gz
